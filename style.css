@@ -1,0 +1,42 @@
+body {
+    background-image: url(./images/mount-and-tree.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    text-align: center;
+    margin: 0;
+    font-family: "Elms Sans";
+    }
+    .nvar {
+    margin: 90px 0px;
+    border: 1px solid red;
+    color: brown;
+    background-color: rgb(255, 210, 199);
+    }
+    .centertable {
+    margin: 0px auto;
+    }
+    h2,
+    p {
+    margin: 0;
+    }
+    thead td {
+    background-color: #b23310;
+    color: white;
+    margin: 100px 100px;
+    padding: 5px 50px;
+    }
+    table {
+    border-spacing: 25px 25px;
+    }
+    tbody td {
+    background-color: #b23310;
+    color: rgba(255, 255, 0, 0.826);
+    height: 130px;
+    }
+    tfoot td {
+    border: 1px none red;
+    background-color: #b23310;
+    color: rgb(0, 155, 134);
+    height: 100px;
+    }
